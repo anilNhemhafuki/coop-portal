@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --coop-primary: #245B38;
+    --coop-accent: #D5A52B;
+    --coop-bg: #F6F8F3;
+    --coop-surface: #FFFFFF;
+    --coop-text: #202820;
+  }
+
+  .dark {
+    --coop-primary: #A7D2AE;
+    --coop-accent: #E0B84D;
+    --coop-bg: #17251C;
+    --coop-surface: #22352A;
+    --coop-text: #F2F5F1;
+  }
+
+  html {
+    font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  .font-mono-tabular {
+    font-family: "JetBrains Mono", monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

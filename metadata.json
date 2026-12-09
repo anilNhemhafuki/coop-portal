@@ -1,0 +1,6 @@
+{
+  "name": "Paurakhi Cooperative Digital Ecosystem",
+  "description": "Bilingual (Nepali & English) cooperative website, member portal, agricultural showcase, membership application workflow, and role-based administration dashboard for Paurakhi Cooperative.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

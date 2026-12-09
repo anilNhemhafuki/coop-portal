@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paurakhi Cooperative | पौरखी सहकारी संस्था लि.</title>
+    <meta
+      name="description"
+      content="Paurakhi Multipurpose Cooperative Ltd. — Official digital ecosystem featuring cooperative services, agricultural produce showcase, regulatory disclosures, member portal, and online membership applications."
+    />
+    <meta property="og:title" content="Paurakhi Cooperative | पौरखी सहकारी संस्था लि." />
+    <meta
+      property="og:description"
+      content="Serving agricultural producers and community savers across Nepal with transparent governance, cooperative finance, and market access."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('paurakhi_theme') || 'system';
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = saved === 'dark' || (saved === 'system' && prefersDark);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F6F8F3] text-[#202820] dark:bg-[#17251C] dark:text-[#F2F5F1] antialiased selection:bg-[#245B38] selection:text-white dark:selection:bg-[#A7D2AE] dark:selection:text-[#17251C]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

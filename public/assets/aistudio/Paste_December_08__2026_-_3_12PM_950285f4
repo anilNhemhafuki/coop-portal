@@ -1,0 +1,1048 @@
+
+{
+  "project": {
+    "name": "Cooperative Digital Ecosystem",
+    "website": "https://paurakhi.coop.np/",
+    "project_type": "Cooperative Website Redesign and Management System",
+    "objective": "Redesign the existing cooperative website and develop a complete digital ecosystem with a public website, member portal, and administration dashboard.",
+    "technology_stack": {
+      "backend": "Laravel",
+      "frontend": "Next.js",
+      "database": "MySQL 8.4",
+      "api_architecture": "REST API",
+      "api_version": "v1",
+      "authentication": "Laravel Sanctum",
+      "frontend_language": "TypeScript",
+      "ui_framework": "Tailwind CSS",
+      "component_library": "shadcn/ui",
+      "state_management": "TanStack Query",
+      "form_management": "React Hook Form",
+      "validation": "Zod",
+      "internationalization": "next-intl",
+      "theme_management": "next-themes",
+      "cache_and_queue": "Redis"
+    }
+  },
+  "project_decisions": {
+    "website_scope": "Full digital ecosystem",
+    "languages": [
+      "Nepali",
+      "English"
+    ],
+    "member_portal": true,
+    "admin_dashboard": true,
+    "agricultural_products": {
+      "enabled": true,
+      "type": "Product showcase only",
+      "ecommerce": false,
+      "cart": false,
+      "online_payment": false,
+      "product_inquiries": true
+    },
+    "theme_options": [
+      "light",
+      "dark",
+      "system"
+    ],
+    "database": "MySQL",
+    "branding": {
+      "preserve_existing_branding": true,
+      "preserve_existing_logo": true,
+      "preserve_existing_name": true,
+      "preserve_existing_identity": true
+    }
+  },
+  "applications": {
+    "public_website": {
+      "name": "Paurakhi Public Website",
+      "domain": "www.paurakhi.coop.np",
+      "purpose": "Provide cooperative information, services, announcements, reports, and public communication.",
+      "modules": [
+        "Homepage",
+        "About Us",
+        "Vision and Mission",
+        "Organization Structure",
+        "Board of Directors",
+        "Management Team",
+        "Services",
+        "Membership Information",
+        "Agricultural Products",
+        "News",
+        "Notices",
+        "Events",
+        "Reports and Disclosures",
+        "Downloads",
+        "Gallery",
+        "Frequently Asked Questions",
+        "Contact Us",
+        "Membership Application",
+        "Privacy Policy"
+      ]
+    },
+    "member_portal": {
+      "name": "Paurakhi Member Portal",
+      "domain": "members.paurakhi.coop.np",
+      "purpose": "Allow registered cooperative members to access their membership information and communicate with the cooperative.",
+      "modules": [
+        "Member Login",
+        "Member Dashboard",
+        "My Profile",
+        "Membership Details",
+        "Membership Application Status",
+        "My Documents",
+        "Announcements",
+        "Events",
+        "Notifications",
+        "Complaints and Feedback",
+        "Profile Update Requests",
+        "Account Settings",
+        "Logout"
+      ]
+    },
+    "admin_dashboard": {
+      "name": "Paurakhi Administration Dashboard",
+      "domain": "admin.paurakhi.coop.np",
+      "purpose": "Provide complete administrative control over website content, members, applications, documents, products, users, and system settings.",
+      "modules": [
+        "Dashboard",
+        "Website Content Management",
+        "Pages Management",
+        "Homepage Management",
+        "Menu Management",
+        "Board Members Management",
+        "Services Management",
+        "News Management",
+        "Notices Management",
+        "Events Management",
+        "Reports Management",
+        "Documents Management",
+        "Agricultural Products Management",
+        "Product Categories Management",
+        "Gallery Management",
+        "FAQ Management",
+        "Member Management",
+        "Membership Applications",
+        "Membership Types",
+        "User Management",
+        "Roles and Permissions",
+        "Contact Messages",
+        "Complaints Management",
+        "Notification Management",
+        "Website Settings",
+        "Audit Logs",
+        "Profile and Account Settings"
+      ]
+    },
+    "backend_api": {
+      "name": "Paurakhi Laravel API",
+      "domain": "api.paurakhi.coop.np",
+      "base_url": "https://api.paurakhi.coop.np/api/v1",
+      "responsibilities": [
+        "Authentication",
+        "Authorization",
+        "Business Logic",
+        "Database Management",
+        "Content Management",
+        "Membership Management",
+        "File Management",
+        "Notifications",
+        "API Validation",
+        "Audit Logging"
+      ]
+    }
+  },
+  "public_website_modules": {
+    "homepage": {
+      "sections": [
+        "Header and Navigation",
+        "Hero Section",
+        "Introduction",
+        "About Cooperative",
+        "Vision and Mission",
+        "Services",
+        "Membership Call to Action",
+        "Agricultural Products",
+        "Latest News",
+        "Latest Notices",
+        "Upcoming Events",
+        "Reports and Downloads",
+        "Contact Information",
+        "Footer"
+      ]
+    },
+    "about_us": {
+      "features": [
+        "Cooperative Introduction",
+        "History",
+        "Vision",
+        "Mission",
+        "Objectives",
+        "Core Values"
+      ]
+    },
+    "organization": {
+      "features": [
+        "Organizational Structure",
+        "Board of Directors",
+        "Management Team",
+        "Committees",
+        "Member Information"
+      ]
+    },
+    "services": {
+      "features": [
+        "Service Listing",
+        "Service Details",
+        "Service Images",
+        "Service Descriptions"
+      ]
+    },
+    "agriculture": {
+      "features": [
+        "Product Categories",
+        "Product Listing",
+        "Product Details",
+        "Product Images",
+        "Availability Status",
+        "Producer Information",
+        "Product Inquiry Form"
+      ],
+      "commerce_enabled": false
+    },
+    "news_and_notices": {
+      "features": [
+        "News Listing",
+        "News Details",
+        "Notice Listing",
+        "Notice Details",
+        "Categories",
+        "Publication Dates",
+        "Featured Content"
+      ]
+    },
+    "events": {
+      "features": [
+        "Upcoming Events",
+        "Past Events",
+        "Event Details",
+        "Event Date",
+        "Event Location",
+        "Event Images"
+      ]
+    },
+    "reports_and_disclosures": {
+      "features": [
+        "Annual Reports",
+        "Audit Reports",
+        "Financial Disclosures",
+        "Annual Programs",
+        "Policies and Plans",
+        "AGM Information",
+        "Governance Information",
+        "Other Required Disclosures"
+      ]
+    },
+    "contact": {
+      "features": [
+        "Contact Details",
+        "Google Maps Location",
+        "Contact Form",
+        "Email Information",
+        "Phone Information",
+        "Social Media Links"
+      ]
+    }
+  },
+  "membership_system": {
+    "features": [
+      "Public Membership Application",
+      "Applicant Registration",
+      "Personal Information",
+      "Address Information",
+      "Document Upload",
+      "Application Submission",
+      "Application Tracking",
+      "Application Review",
+      "Additional Information Request",
+      "Application Approval",
+      "Application Rejection",
+      "Member Code Generation",
+      "Member Account Activation",
+      "Membership History"
+    ],
+    "application_statuses": [
+      "draft",
+      "submitted",
+      "under_review",
+      "needs_information",
+      "approved",
+      "rejected",
+      "withdrawn"
+    ],
+    "member_statuses": [
+      "pending",
+      "active",
+      "inactive",
+      "suspended",
+      "terminated"
+    ],
+    "business_rules": [
+      "Only approved applications can create official member records.",
+      "Every member must have a unique member code.",
+      "An application must be reviewed by an authorized administrator.",
+      "Approval must create the member record and update the application within one database transaction.",
+      "Applicants must not receive administrator permissions.",
+      "Members can only access their own private information.",
+      "All application decisions must be recorded in the review history."
+    ]
+  },
+  "member_portal": {
+    "dashboard_widgets": [
+      "Membership Status",
+      "Member Code",
+      "Membership Date",
+      "Recent Announcements",
+      "Upcoming Events",
+      "Unread Notifications",
+      "Application Status"
+    ],
+    "profile_management": [
+      "View Profile",
+      "Update Personal Information",
+      "Update Contact Information",
+      "Request Address Changes",
+      "Upload Required Documents"
+    ],
+    "communication": [
+      "Submit Complaints",
+      "Send Feedback",
+      "View Replies",
+      "Track Complaint Status",
+      "Receive Notifications"
+    ],
+    "security_rules": [
+      "Members can only view their own records.",
+      "Private documents must require authentication and authorization.",
+      "Sensitive profile changes may require administrator approval.",
+      "Member accounts must not access administrative APIs."
+    ]
+  },
+  "admin_dashboard": {
+    "dashboard_widgets": [
+      "Total Members",
+      "Active Members",
+      "Pending Membership Applications",
+      "Published News",
+      "Active Notices",
+      "Published Documents",
+      "Agricultural Products",
+      "Unresolved Complaints",
+      "Recent Administrative Activities"
+    ],
+    "content_management": {
+      "modules": [
+        "Pages",
+        "Homepage Sections",
+        "Menus",
+        "Board Members",
+        "Services",
+        "News",
+        "Notices",
+        "Events",
+        "FAQs",
+        "Gallery"
+      ],
+      "content_statuses": [
+        "draft",
+        "pending_review",
+        "published",
+        "archived"
+      ],
+      "features": [
+        "Create",
+        "Read",
+        "Update",
+        "Delete",
+        "Publish",
+        "Unpublish",
+        "Schedule Publication",
+        "Preview",
+        "SEO Management",
+        "Nepali Translation",
+        "English Translation"
+      ]
+    },
+    "membership_management": [
+      "View Members",
+      "Create Member Records",
+      "Edit Member Records",
+      "Deactivate Members",
+      "View Applications",
+      "Review Applications",
+      "Request Additional Information",
+      "Approve Applications",
+      "Reject Applications",
+      "View Membership History"
+    ],
+    "document_management": [
+      "Upload Documents",
+      "Edit Document Information",
+      "Manage Categories",
+      "Assign Fiscal Year",
+      "Set Visibility",
+      "Publish Documents",
+      "Archive Documents",
+      "Download Documents"
+    ],
+    "system_management": [
+      "Manage Users",
+      "Manage Roles",
+      "Manage Permissions",
+      "Manage Settings",
+      "View Audit Logs",
+      "Manage Notifications"
+    ]
+  },
+  "user_roles_and_permissions": {
+    "roles": [
+      {
+        "name": "Super Admin",
+        "description": "Complete system access."
+      },
+      {
+        "name": "Administrator",
+        "description": "Manage cooperative operations and assigned administrative functions."
+      },
+      {
+        "name": "Content Manager",
+        "description": "Manage website pages, news, notices, and events."
+      },
+      {
+        "name": "Document Manager",
+        "description": "Manage reports, official documents, and downloads."
+      },
+      {
+        "name": "Member Manager",
+        "description": "Manage member records and membership applications."
+      },
+      {
+        "name": "Agriculture Manager",
+        "description": "Manage agricultural products and categories."
+      },
+      {
+        "name": "Reviewer",
+        "description": "Review assigned content and applications."
+      },
+      {
+        "name": "Member",
+        "description": "Access personal membership information and member services."
+      }
+    ],
+    "permission_strategy": "Role-Based Access Control",
+    "rules": [
+      "Permissions must be checked on the Laravel backend.",
+      "Frontend role checks are only for interface visibility.",
+      "Super Admin has full system permissions.",
+      "Users should only access modules assigned to their roles.",
+      "All sensitive administrative actions must be audited."
+    ]
+  },
+  "database": {
+    "engine": "MySQL 8.4",
+    "storage_engine": "InnoDB",
+    "charset": "utf8mb4",
+    "collation": "utf8mb4_unicode_ci",
+    "standards": [
+      "Use BIGINT UNSIGNED for internal primary keys.",
+      "Use ULID or UUID public identifiers.",
+      "Use foreign keys for relational integrity.",
+      "Use DECIMAL for monetary values.",
+      "Use UTC timestamps.",
+      "Use soft deletes where appropriate.",
+      "Use indexes for frequently queried fields.",
+      "Use separate translation tables for bilingual content.",
+      "Never expose internal sequential database IDs in public URLs."
+    ],
+    "tables": {
+      "authentication_and_authorization": [
+        "users",
+        "roles",
+        "permissions",
+        "role_user",
+        "permission_role",
+        "personal_access_tokens",
+        "password_reset_tokens",
+        "sessions",
+        "audit_logs"
+      ],
+      "membership": [
+        "members",
+        "member_profiles",
+        "member_addresses",
+        "member_documents",
+        "membership_types",
+        "membership_applications",
+        "application_documents",
+        "application_reviews",
+        "member_profile_change_requests"
+      ],
+      "cms": [
+        "pages",
+        "page_translations",
+        "menus",
+        "menu_items",
+        "news",
+        "news_translations",
+        "news_categories",
+        "notices",
+        "notice_translations",
+        "events",
+        "event_translations",
+        "event_registrations",
+        "homepage_sections"
+      ],
+      "documents_and_reports": [
+        "documents",
+        "document_translations",
+        "document_categories",
+        "reports",
+        "fiscal_years",
+        "media",
+        "content_media"
+      ],
+      "agriculture": [
+        "product_categories",
+        "product_category_translations",
+        "agricultural_products",
+        "agricultural_product_translations",
+        "product_media",
+        "product_inquiries"
+      ],
+      "gallery": [
+        "gallery_albums",
+        "gallery_album_translations",
+        "gallery_items"
+      ],
+      "communication_and_settings": [
+        "contact_messages",
+        "complaints",
+        "complaint_replies",
+        "notifications",
+        "notification_preferences",
+        "notification_logs",
+        "settings"
+      ]
+    },
+    "important_relationships": [
+      {
+        "relationship": "users to members",
+        "type": "One-to-One",
+        "description": "A member can have one linked user account."
+      },
+      {
+        "relationship": "members to member_documents",
+        "type": "One-to-Many",
+        "description": "A member can have multiple documents."
+      },
+      {
+        "relationship": "membership_applications to application_documents",
+        "type": "One-to-Many",
+        "description": "An application can contain multiple supporting documents."
+      },
+      {
+        "relationship": "membership_applications to application_reviews",
+        "type": "One-to-Many",
+        "description": "An application can have multiple review records."
+      },
+      {
+        "relationship": "pages to page_translations",
+        "type": "One-to-Many",
+        "description": "A page can have Nepali and English translations."
+      },
+      {
+        "relationship": "agricultural_products to agricultural_product_translations",
+        "type": "One-to-Many",
+        "description": "A product can have multiple language versions."
+      }
+    ]
+  },
+  "api_specification": {
+    "base_url": "https://api.paurakhi.coop.np/api/v1",
+    "response_format": {
+      "success": {
+        "success": true,
+        "message": "Data retrieved successfully",
+        "data": {},
+        "meta": {}
+      },
+      "error": {
+        "success": false,
+        "message": "Validation failed",
+        "errors": {}
+      }
+    },
+    "authentication_endpoints": [
+      "GET /auth/user",
+      "POST /auth/login",
+      "POST /auth/logout",
+      "POST /auth/register",
+      "POST /auth/forgot-password",
+      "POST /auth/reset-password",
+      "POST /auth/verify-email",
+      "POST /auth/change-password"
+    ],
+    "public_endpoints": [
+      "GET /public/settings",
+      "GET /public/homepage",
+      "GET /public/pages",
+      "GET /public/pages/{slug}",
+      "GET /public/menus/{location}",
+      "GET /public/board-members",
+      "GET /public/services",
+      "GET /public/news",
+      "GET /public/news/{slug}",
+      "GET /public/notices",
+      "GET /public/notices/{slug}",
+      "GET /public/events",
+      "GET /public/events/{slug}",
+      "GET /public/reports",
+      "GET /public/documents",
+      "GET /public/products",
+      "GET /public/products/{slug}",
+      "GET /public/gallery",
+      "GET /public/faqs",
+      "POST /public/contact",
+      "POST /public/complaints",
+      "POST /public/product-inquiries"
+    ],
+    "membership_endpoints": [
+      "POST /membership/applications",
+      "GET /membership/applications/{id}",
+      "PUT /membership/applications/{id}",
+      "POST /membership/applications/{id}/documents",
+      "POST /membership/applications/{id}/withdraw"
+    ],
+    "member_endpoints": [
+      "GET /member/dashboard",
+      "GET /member/profile",
+      "PUT /member/profile",
+      "GET /member/documents",
+      "GET /member/announcements",
+      "GET /member/events",
+      "GET /member/notifications",
+      "GET /member/complaints",
+      "POST /member/complaints",
+      "GET /member/complaints/{id}",
+      "POST /member/complaints/{id}/replies",
+      "POST /member/profile-change-requests",
+      "PATCH /member/notifications/{id}/read"
+    ],
+    "admin_endpoints": [
+      "GET /admin/dashboard",
+      "CRUD /admin/pages",
+      "CRUD /admin/menus",
+      "CRUD /admin/board-members",
+      "CRUD /admin/services",
+      "CRUD /admin/news",
+      "CRUD /admin/notices",
+      "CRUD /admin/events",
+      "CRUD /admin/reports",
+      "CRUD /admin/documents",
+      "CRUD /admin/products",
+      "CRUD /admin/product-categories",
+      "CRUD /admin/gallery",
+      "CRUD /admin/faqs",
+      "CRUD /admin/members",
+      "CRUD /admin/users",
+      "CRUD /admin/roles",
+      "CRUD /admin/permissions",
+      "CRUD /admin/settings",
+      "GET /admin/audit-logs",
+      "GET /admin/membership-applications",
+      "POST /admin/membership-applications/{id}/review",
+      "POST /admin/membership-applications/{id}/request-information",
+      "POST /admin/membership-applications/{id}/approve",
+      "POST /admin/membership-applications/{id}/reject"
+    ],
+    "http_status_codes": [
+      200,
+      201,
+      204,
+      400,
+      401,
+      403,
+      404,
+      409,
+      422,
+      429,
+      500
+    ]
+  },
+  "ui_ux_design": {
+    "design_direction": "Modern, professional, trustworthy cooperative identity.",
+    "branding": {
+      "preserve_existing_brand_assets": true,
+      "avoid_unapproved_logo_replacement": true,
+      "avoid_unapproved_brand_name_changes": true
+    },
+    "colors": {
+      "light_theme": {
+        "primary": "#245B38",
+        "accent": "#D5A52B",
+        "background": "#F6F8F3",
+        "surface": "#FFFFFF",
+        "text": "#202820"
+      },
+      "dark_theme": {
+        "primary": "#A7D2AE",
+        "accent": "#E0B84D",
+        "background": "#17251C",
+        "surface": "#22352A",
+        "text": "#F2F5F1"
+      }
+    },
+    "typography": {
+      "english": "Inter",
+      "nepali": "Noto Sans Devanagari"
+    },
+    "theme_features": [
+      "Light Theme",
+      "Dark Theme",
+      "System Theme",
+      "Theme Toggle",
+      "Persistent Theme Preference",
+      "Consistent Theme Across Applications",
+      "No Theme Flash During Page Load"
+    ],
+    "language_features": [
+      "Nepali Language",
+      "English Language",
+      "Language Switcher",
+      "Localized Navigation",
+      "Localized Page Content",
+      "Localized Date Formatting",
+      "Localized SEO Metadata"
+    ],
+    "responsive_design": [
+      "Desktop",
+      "Tablet",
+      "Mobile"
+    ]
+  },
+  "security_requirements": {
+    "authentication": [
+      "Laravel Sanctum",
+      "Secure Password Hashing",
+      "CSRF Protection",
+      "Secure Session Management",
+      "Password Reset",
+      "Optional Two-Factor Authentication"
+    ],
+    "authorization": [
+      "Role-Based Access Control",
+      "Backend Permission Validation",
+      "Member Data Ownership Validation",
+      "Admin Route Protection"
+    ],
+    "data_security": [
+      "HTTPS",
+      "Private Document Storage",
+      "Encrypted Backups",
+      "Database Access Restrictions",
+      "Sensitive Data Protection",
+      "Audit Logging",
+      "Session Revocation"
+    ],
+    "api_security": [
+      "Rate Limiting",
+      "Strict CORS Configuration",
+      "Input Validation",
+      "SQL Injection Protection",
+      "XSS Protection",
+      "Secure File Upload Validation"
+    ],
+    "privacy": [
+      "Collect Only Necessary Personal Information",
+      "Obtain Appropriate Consent",
+      "Restrict Access to Member Information",
+      "Do Not Publicly Expose Identity Documents",
+      "Maintain Data Retention Policies",
+      "Support Member Data Correction Requests"
+    ]
+  },
+  "seo_requirements": [
+    "Dynamic Page Titles",
+    "Meta Descriptions",
+    "Open Graph Metadata",
+    "XML Sitemap",
+    "Robots.txt",
+    "Canonical URLs",
+    "Nepali SEO",
+    "English SEO",
+    "Hreflang Tags",
+    "Organization Structured Data",
+    "Image Alt Text",
+    "Optimized URLs"
+  ],
+  "performance_requirements": {
+    "targets": {
+      "lighthouse_performance": "90+",
+      "largest_contentful_paint": "< 2.5 seconds",
+      "interaction_to_next_paint": "< 200 milliseconds",
+      "cumulative_layout_shift": "< 0.1",
+      "typical_uncached_api_response": "< 500 milliseconds"
+    },
+    "optimization": [
+      "Next.js Server Components",
+      "Image Optimization",
+      "WebP and AVIF Images",
+      "Lazy Loading",
+      "API Caching",
+      "Database Indexing",
+      "Server-Side Pagination",
+      "Redis Caching",
+      "Code Splitting"
+    ]
+  },
+  "deployment_architecture": {
+    "frontend": "Next.js Applications",
+    "backend": "Laravel REST API",
+    "database": "MySQL 8.4",
+    "server": "Ubuntu LTS",
+    "web_server": "Nginx",
+    "php": "Version compatible with selected Laravel release",
+    "node": "Node.js LTS",
+    "ssl": true,
+    "domains": {
+      "website": "www.paurakhi.coop.np",
+      "member_portal": "members.paurakhi.coop.np",
+      "admin": "admin.paurakhi.coop.np",
+      "api": "api.paurakhi.coop.np"
+    },
+    "backup_strategy": {
+      "database_backup": "Daily",
+      "media_backup": "Incremental and versioned",
+      "full_backup": "Weekly",
+      "restore_testing": "Monthly",
+      "offsite_backup": true,
+      "encryption": true,
+      "initial_rpo": "24 hours",
+      "initial_rto": "8 hours"
+    }
+  },
+  "legal_and_compliance": {
+    "jurisdiction": "Nepal",
+    "considerations": [
+      "Cooperative Act 2074",
+      "Applicable Cooperative Rules and Directives",
+      "Privacy Act 2075",
+      "Cooperative By-laws",
+      "Applicable Regulatory Disclosure Requirements"
+    ],
+    "governance_disclosures": [
+      "Annual Reports",
+      "Audit Reports",
+      "Annual Programs and Plans",
+      "AGM Information",
+      "Board of Directors Information",
+      "Membership and Share Capital Aggregates",
+      "Other Legally Required Disclosures"
+    ],
+    "note": "Final disclosure requirements, privacy practices, and document retention policies must be verified against current applicable laws, directives, and cooperative by-laws with a qualified legal adviser."
+  },
+  "testing_requirements": [
+    "Backend Unit Testing",
+    "API Testing",
+    "Authentication Testing",
+    "Authorization Testing",
+    "Membership Workflow Testing",
+    "Database Migration Testing",
+    "Member Data Isolation Testing",
+    "File Upload Testing",
+    "Private Document Access Testing",
+    "Nepali Language Testing",
+    "English Language Testing",
+    "Light Theme Testing",
+    "Dark Theme Testing",
+    "Responsive UI Testing",
+    "SEO Testing",
+    "Performance Testing",
+    "Security Testing",
+    "Backup and Restore Testing",
+    "User Acceptance Testing"
+  ],
+  "development_roadmap": [
+    {
+      "phase": 1,
+      "name": "Existing Website Audit and UI/UX Design",
+      "duration": "1 week",
+      "deliverables": [
+        "Existing Website Analysis",
+        "Requirements Confirmation",
+        "Branding Review",
+        "Sitemap",
+        "Wireframes",
+        "UI Design System"
+      ]
+    },
+    {
+      "phase": 2,
+      "name": "Laravel Backend Foundation",
+      "duration": "1 week",
+      "deliverables": [
+        "Laravel Setup",
+        "MySQL Configuration",
+        "API Structure",
+        "Authentication Foundation",
+        "Role and Permission Foundation"
+      ]
+    },
+    {
+      "phase": 3,
+      "name": "Database and Authentication",
+      "duration": "1 week",
+      "deliverables": [
+        "Database Migrations",
+        "Models and Relationships",
+        "Sanctum Authentication",
+        "Authorization Policies",
+        "Seeders and Factories"
+      ]
+    },
+    {
+      "phase": 4,
+      "name": "CMS and Public APIs",
+      "duration": "1.5 weeks",
+      "deliverables": [
+        "Page Management",
+        "News and Notices",
+        "Events",
+        "Reports",
+        "Documents",
+        "Public API Endpoints"
+      ]
+    },
+    {
+      "phase": 5,
+      "name": "Public Next.js Website",
+      "duration": "1.5 weeks",
+      "deliverables": [
+        "Homepage",
+        "Public Pages",
+        "Bilingual Interface",
+        "Light and Dark Themes",
+        "Responsive Layout",
+        "SEO Integration"
+      ]
+    },
+    {
+      "phase": 6,
+      "name": "Membership and Member Portal",
+      "duration": "1 week",
+      "deliverables": [
+        "Membership Applications",
+        "Application Approval Workflow",
+        "Member Dashboard",
+        "Profile Management",
+        "Member Documents",
+        "Notifications"
+      ]
+    },
+    {
+      "phase": 7,
+      "name": "Admin Dashboard",
+      "duration": "1 week",
+      "deliverables": [
+        "Admin Dashboard",
+        "CMS Management",
+        "Membership Management",
+        "User Management",
+        "Reports Management",
+        "System Settings"
+      ]
+    },
+    {
+      "phase": 8,
+      "name": "Testing and Security",
+      "duration": "1 week",
+      "deliverables": [
+        "Integration Testing",
+        "Security Testing",
+        "Performance Testing",
+        "Bug Fixing",
+        "User Acceptance Testing"
+      ]
+    },
+    {
+      "phase": 9,
+      "name": "Deployment and Training",
+      "duration": "1 week",
+      "deliverables": [
+        "Production Deployment",
+        "Domain Configuration",
+        "SSL Configuration",
+        "Backup Configuration",
+        "Admin Training",
+        "Documentation",
+        "Go Live"
+      ]
+    }
+  ],
+  "acceptance_criteria": [
+    "Public website works in Nepali and English.",
+    "All applications support light, dark, and system themes.",
+    "Public website is responsive on mobile, tablet, and desktop.",
+    "Administrators can manage all assigned website content.",
+    "Membership applications can be submitted and reviewed.",
+    "Approved applications create official member records correctly.",
+    "Members can access only their own private information.",
+    "Documents respect their configured visibility permissions.",
+    "Agricultural products can be managed and displayed without ecommerce functionality.",
+    "Contact messages and complaints can be tracked.",
+    "Administrative actions are recorded in audit logs.",
+    "Search engines can index public pages correctly.",
+    "Backup restoration is tested before production acceptance.",
+    "Critical authentication and privacy tests pass."
+  ],
+  "development_instructions": {
+    "architecture": "Modular Monolith",
+    "code_quality": [
+      "Use reusable components.",
+      "Follow Laravel coding conventions.",
+      "Use TypeScript strictly.",
+      "Keep frontend and backend responsibilities separate.",
+      "Use database transactions for critical operations.",
+      "Use API Resources for consistent responses.",
+      "Use Form Requests for validation.",
+      "Use Policies for authorization.",
+      "Write automated tests.",
+      "Document APIs and database relationships."
+    ],
+    "recommended_repository_structure": {
+      "root": "paurakhi-ecosystem",
+      "folders": [
+        "apps/website",
+        "apps/member-portal",
+        "apps/admin-dashboard",
+        "backend/laravel-api",
+        "packages/ui",
+        "packages/types",
+        "packages/validation",
+        "docs",
+        "docker"
+      ]
+    },
+    "implementation_order": [
+      "Laravel and MySQL Foundation",
+      "Authentication and Authorization",
+      "CMS Backend",
+      "Public Website",
+      "Membership Management",
+      "Member Portal",
+      "Admin Dashboard",
+      "Agricultural Product Showcase",
+      "Testing and Security",
+      "Production Deployment"
+    ]
+  }
+}
